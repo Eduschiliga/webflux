@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: webflux
+  threads:
+    virtual:
+      enabled: true
+
+# Configuração para certificados
+#  ssl:
+#    bundle:
+#      pem:
+#        client-auth:
+#          key:
+#            alias: "client-cert"
+#          keystore:
+#            certificate: "classpath:certs/client-cert.pem"
+#            private-key: "classpath:certs/client-key.pem"
+#          truststore:
+#            certificate: "classpath:certs/server-ca.pem"
